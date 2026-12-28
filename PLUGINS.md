@@ -19,3 +19,5 @@ Pour écrire le vôtre : [le guide](https://codaworld.coda.school/docs/plugins).
 ## Catalogue
 
 <!-- Une ligne par plugin : - https://github.com/auteur/depot -->
+
+- https://github.com/GauthierWebDev/codaworld-kikimeter
